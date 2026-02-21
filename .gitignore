@@ -1,18 +1,12 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+# 忽略所有 .o 结尾的文件
+*.o
 
-# Other files and folders
-.settings/
+# 忽略特定的可执行程序
+a.out
+my_process
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# 忽略日志文件
+*.log
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# 忽略某个文件夹
+temp/
